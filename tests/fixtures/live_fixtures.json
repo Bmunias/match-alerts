@@ -1,0 +1,26 @@
+{
+  "get": "fixtures",
+  "parameters": {"live": "all"},
+  "errors": [],
+  "results": 2,
+  "response": [
+    {
+      "fixture": {"id": 1208001, "status": {"long": "Second Half", "short": "2H", "elapsed": 67}},
+      "league": {"id": 39, "name": "Premier League"},
+      "teams": {
+        "home": {"id": 42, "name": "Arsenal"},
+        "away": {"id": 49, "name": "Chelsea"}
+      },
+      "goals": {"home": 1, "away": 0}
+    },
+    {
+      "fixture": {"id": 1208002, "status": {"long": "Halftime", "short": "HT", "elapsed": 45}},
+      "league": {"id": 253, "name": "Major League Soccer"},
+      "teams": {
+        "home": {"id": 1616, "name": "CF Montreal"},
+        "away": {"id": 1601, "name": "Toronto FC"}
+      },
+      "goals": {"home": 0, "away": 0}
+    }
+  ]
+}

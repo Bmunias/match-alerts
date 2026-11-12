@@ -1,0 +1,30 @@
+# Alert rules. Each rule fires once per match when the condition becomes true.
+#
+# stat:     a field on TeamStats (see src/match_alerts/models.py)
+# operator: one of  >  >=  <  <=  ==
+# value:    the threshold
+# side:     home, away, or either
+# min_minute (optional): only check after this match minute
+
+rules:
+  - name: Shot pressure
+    stat: shots_on_target
+    operator: ">="
+    value: 6
+    side: either
+    message: "{team} has {value} shots on target by minute {minute}"
+
+  - name: Possession dominance
+    stat: possession_pct
+    operator: ">="
+    value: 70
+    side: either
+    min_minute: 20
+    message: "{team} holding {value}% possession at minute {minute}"
+
+  - name: Corner pressure
+    stat: corners
+    operator: ">="
+    value: 8
+    side: either
+    message: "{team} has {value} corners by minute {minute}"
